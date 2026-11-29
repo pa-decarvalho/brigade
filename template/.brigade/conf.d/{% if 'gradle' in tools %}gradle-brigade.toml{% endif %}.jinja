@@ -5,7 +5,7 @@
 # renovate: datasource=java-version depName=java-jdk
 java = "temurin-{{ gradle_java_version | default('25.0.5+8', true) }}"
 # renovate: datasource=gradle-version depName=gradle
-gradle = "{{ gradle_version | default('9.9.2', true) }}"
+gradle = "{{ gradle_version | default('9.9.3', true) }}"
 
 # Gradle runs the project's build (settings.gradle.kts...), not its wrapper (gradlew); it
 # writes build/ and .gradle/ (ignore them) and downloads to ~/.gradle (not cached in CI).
