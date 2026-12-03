@@ -24,7 +24,7 @@ services:
   # docker repository as localhost:5099 only (plain HTTP is allowed on
   # localhost).
   nexus:
-    image: sonatype/nexus3:3.98.3
+    image: sonatype/nexus3:3.99.0
     environment:
       INSTALL4J_ADD_VM_PARAMS: -Xms768m -Xmx768m -XX:MaxDirectMemorySize=512m
     ports: ["127.0.0.1:8099:8081", "127.0.0.1:5099:5000"]
