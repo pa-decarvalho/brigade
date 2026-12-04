@@ -1,7 +1,7 @@
 {%- set config = trivy_config or '.brigade/configs/trivy.yaml' -%}
 [tools]
 # renovate: datasource=github-releases depName=aquasecurity/trivy
-"aqua:aquasecurity/trivy" = "{{ trivy_version | default('0.76.2', true) }}"
+"aqua:aquasecurity/trivy" = "{{ trivy_version | default('0.77.0', true) }}"
 
 [tasks."trivy:lint"]
 description = "Check dependencies for vulnerabilities and files for secrets with Trivy"
