@@ -1,8 +1,8 @@
 [tools]
 # renovate: datasource=node-version depName=node
-node = "{{ prettier_node_version | default('26.13.1', true) }}"
+node = "{{ prettier_node_version | default('26.15.0', true) }}"
 # renovate: datasource=npm depName=prettier
-"npm:prettier" = "{{ prettier_version | default('3.10.1', true) }}"
+"npm:prettier" = "{{ prettier_version | default('3.10.2', true) }}"
 
 [tasks."prettier:lint"]
 description = "Check formatting (JavaScript, TypeScript, JSON, YAML, Markdown, CSS...) with Prettier"

@@ -1,8 +1,8 @@
 [tools]
 # renovate: datasource=node-version depName=node
-node = "{{ gitlab_ci_local_node_version | default('26.13.1', true) }}"
+node = "{{ gitlab_ci_local_node_version | default('26.15.0', true) }}"
 # renovate: datasource=npm depName=gitlab-ci-local
-"npm:gitlab-ci-local" = "{{ gitlab_ci_local_version | default('4.77.1', true) }}"
+"npm:gitlab-ci-local" = "{{ gitlab_ci_local_version | default('4.78.0', true) }}"
 
 # Replays the merge request pipeline in Docker. Does nothing in a GitLab pipeline (GITLAB_CI is
 # set: "false" in gitlab-ci-local, where the replayed test job runs it again; "true" on GitLab).
